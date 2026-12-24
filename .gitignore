@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Workflow: untracked PR notes and scratch
+artifacts/
