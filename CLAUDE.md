@@ -55,5 +55,5 @@ docs/NN-SLUG/
 
 - Record every non-obvious decision, and every user redirect, in `DECISIONS.md` with a date.
 - Keep `STATUS.md` current so a cold session can resume from the goal folder alone.
-- Never push to `main`. Never merge. Never force-push. Pushing the goal branch is fine.
+- Always work on a branch (a goal worktree, or a `chore/` branch for repo setup). Never commit or push to `main` or `dev`. Never merge. Never force-push. Pushing the working branch is fine.
 - Don't use agents to implement. Subagents are read-only helpers (`researcher`, `reviewer`).
