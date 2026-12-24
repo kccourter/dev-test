@@ -5,7 +5,7 @@ disable-model-invocation: true
 argument-hint: [optional: INC-0x to run, default next unfinished]
 ---
 
-Run the implementation phase for the goal in the current worktree. Target increment: `$ARGUMENTS` (default: the next unfinished increment whose dependencies are done). Confirm planning was approved in `STATUS.md`; if not, stop.
+Run the implementation phase for the goal in the current worktree. Target increment: `$ARGUMENTS` (default: the next unfinished increment whose dependencies are done). The first time this runs for a goal, invoking it is the user's approval of the plan: record it in `STATUS.md` (last approval: plan, with today's date) and `DECISIONS.md`. If no `INC-*.md` files exist, planning hasn't run: say so and stop. On later runs (after a pause or a replan) don't re-record; just continue.
 
 For the increment:
 

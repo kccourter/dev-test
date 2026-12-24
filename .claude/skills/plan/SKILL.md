@@ -7,7 +7,7 @@ argument-hint: [optional sizing or ordering preferences]
 
 Run the planning phase for the goal in the current worktree. Guidance from the user: `$ARGUMENTS`.
 
-1. Read the goal docs, especially the approved `ARCH.md`. Confirm architecture was approved in `STATUS.md`; if not, stop.
+1. Read the goal docs, especially the approved `ARCH.md`. Invoking this skill is the user's approval of architecture: record it in `STATUS.md` (last approval: architecture, with today's date) and `DECISIONS.md`. If `ARCH.md` doesn't exist, architecture hasn't run: say so and stop.
 2. Break the solution into small increments, each independently committable and verifiable. Write one file per increment, `INC-01.md`, `INC-02.md`, …, each with:
    - one-line summary (this becomes the commit message: `Increment 0x: <summary>`)
    - `R#` served

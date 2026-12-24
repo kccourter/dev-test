@@ -10,6 +10,8 @@ Each phase is a slash command in `.claude/skills/`. Each produces documents in t
 
 **Gate rule:** a phase starts only when the user says so (e.g. "bootstrap approved, research" or by typing the slash command). Finishing a phase's documents is never permission to start the next phase. While a phase is open, keep iterating on its documents until the user approves.
 
+**Recording approvals:** approval is the user invoking the next phase's skill (or saying "approved" for closeout). That next skill writes the approval into `STATUS.md` and `DECISIONS.md` as its first step. Nothing else records approvals, and no skill refuses to run because an approval is missing; it refuses only if the previous phase's document doesn't exist.
+
 ## Goal layout
 
 Every goal lives in `docs/NN-SLUG/`:

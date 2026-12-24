@@ -13,6 +13,6 @@ Close out the goal in the current worktree. Argument: `$ARGUMENTS`.
 3. Update `STATUS.md` (awaiting closeout approval). Commit as `Closeout: NN-SLUG` and push. **Stop.**
 
 **Stage 2 — PR notes (only after the user approves the closeout, i.e. `approved` argument or explicit instruction):**
-1. Write `artifacts/pr-notes/PR-<slug>.md` at the repo root of the worktree: title, summary, what changed and why, requirement coverage, how to test (from the runbook), risks, and follow-ups.
+1. Record the approval in `STATUS.md` (last approval: closeout, with today's date) and `DECISIONS.md`. Write `artifacts/pr-notes/PR-<slug>.md` at the repo root of the worktree: title, summary, what changed and why, requirement coverage, how to test (from the runbook), risks, and follow-ups.
 2. Ensure `artifacts/` is in `.gitignore` and that nothing under it is staged.
 3. Do not open the PR or merge. Tell the user where the notes are.
