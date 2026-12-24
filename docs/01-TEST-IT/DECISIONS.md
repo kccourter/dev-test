@@ -12,3 +12,7 @@
 - Math depth: **same as the UKF tutorial**.
 - Dependencies: **numpy and matplotlib only**, if that gets the job done.
 - PLAN-00 revised: R3 and R4 firmed up, dependency requirement added as R5, old R5/R6 renumbered R6/R7. Two questions remain (final landing place of the deliverable; sibling clone path).
+
+## 2026-12-24: bootstrap review, round 2
+- Deliverable lands as a **PR against `kccourter/kalman`** (added as R6; later requirements renumbered R7, R8). Sibling clone path confirmed: `../kalman`.
+- Workflow fix split out to PR dev-test#4 (`chore/dev-base-cleanup`): `--no-track` on goal worktrees (the first worktree inherited `origin/dev` as upstream until `push -u` corrected it), cross-repo goal rules in CLAUDE.md, PR base recorded in PR notes. Audit found no remaining `origin/main` references on `origin/dev`.
