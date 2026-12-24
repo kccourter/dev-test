@@ -36,6 +36,7 @@ docs/NN-SLUG/
 ## Branches and worktrees
 
 - Branch name is the label as given: `task/system-metrics`. Create it locally and push upstream with tracking at bootstrap.
+- `dev` is the integration branch: goal branches start from `origin/dev` and their PRs target `dev`. `main` is only updated by promoting `dev` through a PR.
 - Each goal gets its own worktree at `../dev-test-wt/NN-SLUG` so goals can run in parallel. Do the goal's work there, never in the main checkout.
 
 ## Requirements traceability
