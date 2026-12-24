@@ -37,7 +37,15 @@ docs/NN-SLUG/
 
 - Branch name is the label as given: `task/system-metrics`. Create it locally and push upstream with tracking at bootstrap.
 - `dev` is the integration branch: goal branches start from `origin/dev` and their PRs target `dev`. `main` is only updated by promoting `dev` through a PR.
-- Each goal gets its own worktree at `../dev-test-wt/NN-SLUG` so goals can run in parallel. Do the goal's work there, never in the main checkout.
+- Each goal gets its own worktree at `../dev-test-wt/NN-SLUG` so goals can run in parallel. Do the goal's work there, never in the primary checkout.
+
+## Goals that deliver to another repo
+
+When a goal's deliverable belongs in a different repo (e.g. `kccourter/kalman`):
+- Clone it as a sibling of the worktree (`../<name>`), outside this repo. Never nest it inside the worktree.
+- Work on a branch there cut from that repo's own integration branch (check its default branch; don't assume `dev`). Never commit or push to that repo's default branch.
+- This repo's goal folder holds the docs and evidence; the other repo holds the code. Record the clone path, branch and base in `DECISIONS.md`.
+- PRs go against that repo's integration branch. Opening them still needs the user's go-ahead.
 
 ## Requirements traceability
 
@@ -52,7 +60,7 @@ docs/NN-SLUG/
 ## Closeout and PR notes
 
 - `CLOSEOUT.md`: evidence per `R#` plus a runbook the user can run to prove the results.
-- Only after the user approves closeout: write PR notes to `artifacts/pr-notes/PR-<slug>.md`. `artifacts/` is untracked and never committed.
+- Only after the user approves closeout: write PR notes to `artifacts/pr-notes/PR-<slug>.md`. `artifacts/` is untracked and never committed. The notes state the PR's target repo and base branch (`dev` for this repo; the other repo's integration branch for cross-repo goals).
 
 ## Conventions
 
