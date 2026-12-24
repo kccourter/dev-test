@@ -9,7 +9,7 @@ Bootstrap a goal. Arguments: `$ARGUMENTS` — a label (like `task/make-x`) and a
 
 1. `git fetch --all --prune`. Find the highest `NN` among `docs/NN-*` on the current branch and on every `origin/*` branch (`git ls-tree -d --name-only origin/<b> docs/`). New number = max + 1, zero-padded to 2 digits (01 if none).
 2. SLUG = label after the slash, uppercased. Goal folder = `docs/NN-SLUG`.
-3. Create the branch `<label>` from up-to-date `origin/main` in a new worktree: `git worktree add -b <label> ../dev-test-wt/NN-SLUG origin/main`. Work in that worktree from here on. Push with upstream tracking: `git push -u origin <label>`.
+3. Create the branch `<label>` from up-to-date `origin/dev` (the integration branch) in a new worktree: `git worktree add -b <label> ../dev-test-wt/NN-SLUG origin/dev`. Work in that worktree from here on. Push with upstream tracking: `git push -u origin <label>`.
 4. In the worktree, create:
    - `README.md` — title, label, branch, BLUF, link list to the other docs, current phase.
    - `PLAN-00.md` — purpose, numbered requirements `R1…Rn` (testable statements derived from the BLUF), non-goals, open questions. Mark inferred requirements as "(inferred — confirm)".
